@@ -8,4 +8,4 @@ os.makedirs(out, exist_ok=True)
 path = os.path.join(out, "entry.txt")
 with open(path, "w", encoding="utf-8") as fh:
     fh.write(ENTRY)
-print(f"wrote {len(ENTRY)} chars to {path}")
+print(f"mom's text ready: {len(ENTRY)} chars written to {path}")
